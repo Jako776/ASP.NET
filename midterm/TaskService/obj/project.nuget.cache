@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "5R2stvAO8+4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zhalg\\OneDrive\\Desktop\\asp\\midterm\\TaskService\\TaskService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zhalg\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\zhalg\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\zhalg\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\zhalg\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}
